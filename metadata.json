@@ -1,0 +1,6 @@
+{
+  "name": "Leaf / Still: Stone-ground matcha",
+  "description": "Stone-ground matcha four-beat scroll story and shop for Leaf / Still.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
